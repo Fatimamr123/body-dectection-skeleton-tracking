@@ -1,0 +1,93 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Body Detection & Skeleton Tracking</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            font-family: Arial, sans-serif;
+
+            background: #111827;
+            color: white;
+        }
+
+        .container {
+            text-align: center;
+        }
+
+        h1 {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+
+        p {
+            font-size: 18px;
+            color: #cbd5e1;
+            margin-bottom: 30px;
+        }
+
+        button {
+            padding: 15px 35px;
+
+            font-size: 18px;
+            font-weight: bold;
+
+            color: white;
+            background: #2563eb;
+
+            border: none;
+            border-radius: 8px;
+
+            cursor: pointer;
+
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background: #1d4ed8;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>AI Body Detection</h1>
+
+        <p>Body Detection & Skeleton Tracking</p>
+
+        <button onclick="startDetection()">
+            Get Started
+        </button>
+
+    </div>
+
+
+    <script>
+        function startDetection() {
+            window.location.href = "/start";
+        }
+    </script>
+
+</body>
+
+</html>
+
